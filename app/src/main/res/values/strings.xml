@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Maxx</string>
+    <string name="accessibility_service_label">Maxx Voice Operator</string>
+    <string name="accessibility_service_description">Allows Maxx to read visible screen elements, perform navigation, scroll, type text, and execute voice-controlled taps and swipes with your permission.</string>
+</resources>
