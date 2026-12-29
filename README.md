@@ -6,7 +6,7 @@
 
 <p><strong>Voice-controlled Android assistant with a draggable Floating Mic overlay — built for English, Hindi &amp; Hinglish.</strong></p>
 
-<p> <a href="https://github.com/OWNER/REPO/releases/latest"> <img src="https://img.shields.io/github/v/release/OWNER/REPO?style=for-the-badge&color=2ea44f" alt="Latest Release" /> </a> <a href="https://github.com/OWNER/REPO/releases"> <img src="https://img.shields.io/github/downloads/OWNER/REPO/total?style=for-the-badge&color=0969da" alt="Total Downloads" /> </a> <a href="https://github.com/OWNER/REPO/stargazers"> <img src="https://img.shields.io/github/stars/OWNER/REPO?style=for-the-badge&color=e3b341" alt="GitHub Stars" /> </a> <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026%2B)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" /> <a href="LICENSE"> <img src="https://img.shields.io/github/license/OWNER/REPO?style=for-the-badge&color=8957e5" alt="MIT License" /> </a> </p>
+<p> <a href="https://github.com/Ashish-434/maxx/releases/latest"> <img src="https://img.shields.io/github/v/release/Ashish-434/maxx?style=for-the-badge&color=2ea44f" alt="Latest Release" /> </a> <a href="https://github.com/Ashish-434/maxx/releases"> <img src="https://img.shields.io/github/downloads/Ashish-434/maxx/total?style=for-the-badge&color=0969da" alt="Total Downloads" /> </a> <a href="https://github.com/Ashish-434/maxx/stargazers"> <img src="https://img.shields.io/github/stars/Ashish-434/maxx?style=for-the-badge&color=e3b341" alt="GitHub Stars" /> </a> <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026%2B)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 8.0+" /> <a href="LICENSE"> <img src="https://img.shields.io/github/license/Ashish-434/maxx?style=for-the-badge&color=8957e5" alt="MIT License" /> </a> </p>
 
 </div>
 
@@ -34,9 +34,9 @@
 
 <div align="center">
 
-<p> <a href="https://github.com/OWNER/REPO/releases/download/TAG/APP_NAME.apk"> <img src="assets/btn-download-apk.svg" alt="Download Maxx APK for Android" width="260" /> </a> &nbsp;&nbsp; <a href="https://github.com/OWNER/REPO/releases"> <img src="assets/btn-all-releases.svg" alt="View All Releases" width="210" /> </a> </p>
+<p> <a href="https://github.com/Ashish-434/maxx/releases/download/v1.0.0/Maxx-v1.0.0.apk"> <img src="assets/btn-download-apk.svg" alt="Download Maxx APK for Android" width="260" /> </a> &nbsp;&nbsp; <a href="https://github.com/Ashish-434/maxx/releases"> <img src="assets/btn-all-releases.svg" alt="View All Releases" width="210" /> </a> </p>
 
-<p> <strong>Direct links:</strong> <a href="https://github.com/OWNER/REPO/releases/download/TAG/APP_NAME.apk">Download APK (TAG)</a> &nbsp;·&nbsp; <a href="https://github.com/OWNER/REPO/releases">All Releases &amp; Changelogs</a> </p>
+<p> <strong>Direct links:</strong> <a href="https://github.com/Ashish-434/maxx/releases/download/v1.0.0/Maxx-v1.0.0.apk">Download APK (v1.0.0)</a> &nbsp;·&nbsp; <a href="https://github.com/Ashish-434/maxx/releases">All Releases &amp; Changelogs</a> </p>
 
 </div>
 
@@ -67,7 +67,7 @@
 
 ## Project Structure (38 Files)
 
-Every file in this repository is organized into a small, flat layout so you can find anything quickly:
+Every file in this maxxsitory is organized into a small, flat layout so you can find anything quickly:
 
 ```text
 maxx/
@@ -100,7 +100,7 @@ maxx/
         │   │   │   ├── MaxxOrchestrator.kt       # Coordinates voice, parser, safety, and execution
         │   │   │   ├── SafetyGuard.kt            # Checks commands against safety rules
         │   │   │   ├── ScreenCapture.kt          # Optional MediaProjection screen capture service
-        │   │   │   ├── SettingsRepository.kt     # Saves language, API key, and preferences
+        │   │   │   ├── Settingsmaxxsitory.kt     # Saves language, API key, and preferences
         │   │   │   └── VoiceController.kt        # Manages Android SpeechRecognizer
         │   │   └── ui/
         │   │       ├── ThemeAndLogo.kt           # Colors, typography, and Maxx logo composable
@@ -119,7 +119,7 @@ maxx/
 
 ### Option 1: Android Studio
 
-1. Open the repository folder in **Android Studio** (Hedgehog or newer).
+1. Open the maxxsitory folder in **Android Studio** (Hedgehog or newer).
 2. Wait for Gradle sync to finish.
 3. Click **Run** (or **Build > Build Bundle(s) / APK(s) > Build APK(s)**).
 
@@ -134,7 +134,7 @@ The compiled APK will be created at: `app/build/outputs/apk/debug/app-debug.apk`
 
 ### Option 3: GitHub Actions (No Local Setup)
 
-Push this repository to GitHub. The included `.github/workflows/android-ci.yml` workflow automatically runs unit tests and builds the debug APK on every push.
+Push this maxxsitory to GitHub. The included `.github/workflows/android-ci.yml` workflow automatically runs unit tests and builds the debug APK on every push.
 
 ## Required Permissions (Android 8.0+ / API 26+)
 
